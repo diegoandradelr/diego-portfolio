@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="91.3719mm" height="59.8296mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 9672.15 6333.25"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil2 {fill:#120D64}
+    .fil0 {fill:#0F172A;fill-rule:nonzero}
+    .fil1 {fill:#39FF14;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+ <g id="Camada_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <path class="fil0" d="M1.33 0l1638.98 0c667.68,0 1164.75,92.7 1492.54,278.09 327.8,185.39 620.67,476.92 879.95,878.59 259.28,400.34 389.6,905.47 389.6,1518.07 0,768.44 -227.05,1411.94 -679.78,1927.82 -452.74,515.88 -1077.43,773.82 -1874.08,773.82l-1847.21 0 0 -5376.39zm1233.26 991.45l0 3377.38 517.23 0c458.11,0 797.99,-171.96 1019.66,-514.54 221.67,-342.57 333.17,-745.6 333.17,-1207.74 0,-325.11 -63.14,-627.38 -190.76,-904.13 -126.28,-276.75 -283.47,-471.54 -471.55,-583.05 -188.07,-111.51 -415.11,-167.93 -678.42,-167.93l-529.32 0z"/>
+  <path class="fil0" d="M6776.03 7.71l1672.57 5376.39 -1352.83 0 -331.82 -1112.35 -1733.02 0 -339.89 1112.35 -1102.95 0 1720.93 -5376.39 1467.02 0zm-1444.19 3272.58l1136.54 0 -562.89 -1883.48 -573.65 1883.48z"/>
+  <polygon class="fil1" points="9667.98,5384.67 8450.83,5384.67 8450.83,4167.52 9667.98,4167.52 "/>
+  <polygon class="fil2" points="-0,5341.96 9672.15,5341.96 9672.15,6333.25 -0,6333.25 "/>
+ </g>
+</svg>

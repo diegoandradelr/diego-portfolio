@@ -1,0 +1,68 @@
+.contact {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3.4rem 2rem 4.5rem;
+  opacity: 0;
+  transform: translateY(60px);
+  transition:
+    opacity 0.8s ease-out,
+    transform 0.8s ease-out;
+}
+
+.contact.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.contact h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.9rem;
+  margin: 0 0 1.1rem;
+  color: var(--color-text);
+}
+
+.mark {
+  color: var(--color-accent);
+}
+
+.email {
+  font-size: 1.05rem;
+  color: var(--color-text);
+  text-decoration: underline;
+  text-decoration-color: var(--color-line);
+  text-underline-offset: 3px;
+  transition:
+    color 0.15s ease,
+    text-decoration-color 0.15s ease;
+}
+
+.email:hover {
+  color: var(--color-accent);
+  text-decoration-color: var(--color-accent);
+}
+
+.note {
+  font-family: var(--font-mono);
+  font-style: italic;
+  font-size: 0.78rem;
+  color: var(--color-accent);
+  margin: 0.9rem 0 0;
+}
+
+.social {
+  display: flex;
+  gap: 1.4rem;
+  font-size: 0.9rem;
+  margin-top: 2.2rem;
+}
+
+.social a {
+  text-decoration: none;
+  color: var(--color-text-secondary);
+  transition: color 0.15s ease;
+}
+
+.social a:hover {
+  color: var(--color-accent);
+}

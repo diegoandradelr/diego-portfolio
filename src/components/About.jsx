@@ -1,0 +1,63 @@
+import useScrollReveal from "../hooks/useScrollReveal";
+import styles from "./About.module.css";
+
+const working = [
+  "Componentizo a interface antes de estilizar, pra manter tudo organizado.",
+  "Escrevo CSS pensando em telas de tamanhos diferentes desde o início.",
+  "Testo com teclado e leitor de tela antes de considerar pronto.",
+  "Pergunto cedo quando não sei algo — economiza tempo dos dois lados.",
+];
+
+const stack = [
+  { label: "Linguagens", items: ["HTML", "CSS", "JavaScript"] },
+  { label: "Bibliotecas", items: ["React", "React Router"] },
+  { label: "Estilização", items: ["CSS Modules", "Tailwind"] },
+  { label: "Ferramentas", items: ["Git", "GitHub", "Vite"] },
+];
+
+function About() {
+  const [ref, isVisible] = useScrollReveal();
+
+  return (
+    <section
+      id="about"
+      ref={ref}
+      className={`${styles.about} ${isVisible ? styles.visible : ""}`}
+    >
+      <div className={styles.grid}>
+        <div>
+          <h2>Sobre</h2>
+          <p>
+            Estou construindo minha carreira em desenvolvimento front-end, com
+            foco em criar interfaces acessíveis, bem pensadas e agradáveis de
+            usar. Cada projeto é uma oportunidade de aprender, testar ideias e
+            evoluir como profissional.
+          </p>
+        </div>
+        <div>
+          <p className={styles.label}>Como eu trabalho</p>
+          <ul className={styles.workingList}>
+            {working.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <div className={styles.stackGrid}>
+        {stack.map((column) => (
+          <div key={column.label}>
+            <p className={styles.label}>{column.label}</p>
+            <div className={styles.tags}>
+              {column.items.map((item) => (
+                <span key={item}>{item}</span>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export default About;

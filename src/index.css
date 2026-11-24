@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Sora", system-ui, sans-serif;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+:root {
+  --color-bg: #f4f1ea;
+  --color-surface: #f4f1ea;
+  --color-surface-2: #ede8db;
+  --color-accent: #c2401e;
+  --color-text: #1c1f1a;
+  --color-text-secondary: #5c5f53;
+  --color-text-faint: #6b6c5e;
+  --color-line: #dad5c6;
+  --color-text-on-accent: #ffffff;
+  --font-mono: "DM Mono", monospace;
+  --font-serif: "Source Serif 4", Georgia, serif;
+}

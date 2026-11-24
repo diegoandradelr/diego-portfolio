@@ -1,0 +1,9 @@
+.footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.6rem 2rem 2.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-text-faint);
+  text-align: center;
+}
