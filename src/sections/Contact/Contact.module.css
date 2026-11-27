@@ -8,6 +8,8 @@
   font-family: var(--font-serif);
   font-weight: 400;
   font-size: 1.9rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
   margin: 0 0 1.1rem;
   color: var(--color-text);
 }

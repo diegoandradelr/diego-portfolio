@@ -9,12 +9,6 @@ body {
   background-color: var(--color-bg);
 }
 
-h2 {
-  font-size: clamp(1.75rem, 4vw, 3rem);
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-}
-
 :focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 3px;
