@@ -16,7 +16,7 @@ function ProjectDetail() {
     <section className={styles.detail}>
       <title>{`${project.nome} — Diego Andrade`}</title>
       <Link to="/#projects" className={styles.back}>
-        ← Todos os projetos
+        <span aria-hidden="true">←</span> Todos os projetos
       </Link>
 
       <span className={styles.eyebrow}>PROJETO</span>
@@ -27,10 +27,10 @@ function ProjectDetail() {
 
       <div className={styles.actions}>
         <a href={project.repoUrl} target="_blank" rel="noopener noreferrer">
-          Repositório →
+          Repositório <span aria-hidden="true">→</span>
         </a>
         <a href={project.deployUrl} target="_blank" rel="noopener noreferrer">
-          Ver ao vivo →
+          Ver ao vivo <span aria-hidden="true">→</span>
         </a>
       </div>
     </section>

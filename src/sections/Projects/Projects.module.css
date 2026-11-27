@@ -41,6 +41,7 @@
 .more {
   display: inline-flex;
   align-items: center;
+  gap: 0.3em;
   min-height: 44px;
   margin-top: 1rem;
   font-family: var(--font-mono);

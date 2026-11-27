@@ -9,7 +9,7 @@ function NotFound({ text = "Esse endereço não existe ou foi movido." }) {
       <h1>Página não encontrada</h1>
       <p>{text}</p>
       <Link to="/" className={styles.back}>
-        ← Voltar para o início
+        <span aria-hidden="true">←</span> Voltar para o início
       </Link>
     </section>
   );

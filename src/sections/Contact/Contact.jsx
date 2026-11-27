@@ -11,12 +11,17 @@ function Contact() {
       className={`${styles.contact} ${isVisible ? styles.visible : ""}`}
     >
       <h2>
-        <span className={styles.mark}>*</span> Vamos conversar.
+        <span className={styles.mark} aria-hidden="true">
+          *
+        </span>{" "}
+        Vamos conversar.
       </h2>
       <a className={styles.email} href="mailto:diegoalr@hotmail.com">
         diegoalr@hotmail.com
       </a>
-      <p className={styles.note}>* disponível para novas oportunidades</p>
+      <p className={styles.note}>
+        <span aria-hidden="true">*</span> disponível para novas oportunidades
+      </p>
       <div className={styles.social}>
         <a
           href="https://linkedin.com/in/diegoandradelr"

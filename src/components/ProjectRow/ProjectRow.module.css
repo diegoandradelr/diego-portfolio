@@ -50,6 +50,7 @@
 .links a {
   display: inline-flex;
   align-items: center;
+  gap: 0.3em;
   min-height: 44px;
   color: var(--color-text);
   text-decoration: underline;
