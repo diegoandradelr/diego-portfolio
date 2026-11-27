@@ -1,6 +1,6 @@
 import { useParams, Link } from "react-router-dom";
-import { projects } from "../data/projects";
-import TechList from "./TechList";
+import { projects } from "../../data/projects";
+import TechList from "../../components/TechList/TechList";
 import styles from "./ProjectDetail.module.css";
 
 function ProjectDetail() {

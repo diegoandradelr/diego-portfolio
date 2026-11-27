@@ -1,9 +1,8 @@
 import { Route, Routes } from "react-router-dom";
-
-import Footer from "./components/Footer";
-import Header from "./components/Header";
-import Home from "./components/Home";
-import ProjectDetail from "./components/ProjectDetail";
+import Footer from "./components/Footer/Footer";
+import Header from "./components/Header/Header";
+import Home from "./pages/Home/Home";
+import ProjectDetail from "./pages/ProjectDetail/ProjectDetail";
 
 function App() {
   return (

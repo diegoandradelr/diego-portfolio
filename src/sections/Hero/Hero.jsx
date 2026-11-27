@@ -1,4 +1,4 @@
-import foto from "../assets/fotolinkedin.jpg";
+import foto from "../../assets/fotolinkedin.jpg";
 import styles from "./Hero.module.css";
 
 function Hero() {

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import TechList from "./TechList";
+import TechList from "../TechList/TechList";
 import styles from "./ProjectRow.module.css";
 
 function ProjectRow({ project, number }) {

@@ -1,6 +1,6 @@
-import useScrollReveal from "../hooks/useScrollReveal";
-import ProjectRow from "./ProjectRow";
-import { projects } from "../data/projects";
+import useScrollReveal from "../../hooks/useScrollReveal";
+import ProjectRow from "../../components/ProjectRow/ProjectRow";
+import { projects } from "../../data/projects";
 import styles from "./Projects.module.css";
 
 function Projects() {

@@ -1,4 +1,4 @@
-import useScrollReveal from "../hooks/useScrollReveal";
+import useScrollReveal from "../../hooks/useScrollReveal";
 import styles from "./About.module.css";
 
 const working = [
