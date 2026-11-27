@@ -17,7 +17,7 @@ function ProjectRow({ project, number }) {
             href={project.repoUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Repositório do projeto ${project.nome}`}
+            aria-label={`Repositório: ${project.nome}`}
           >
             Repositório →
           </a>
@@ -25,7 +25,7 @@ function ProjectRow({ project, number }) {
             href={project.deployUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Ver ${project.nome} ao vivo`}
+            aria-label={`Ver ao vivo: ${project.nome}`}
           >
             Ver ao vivo →
           </a>
