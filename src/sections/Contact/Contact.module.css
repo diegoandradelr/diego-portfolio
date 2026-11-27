@@ -73,3 +73,11 @@
 .social a:hover {
   color: var(--color-accent);
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .contact {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
