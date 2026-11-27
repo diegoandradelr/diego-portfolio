@@ -12,13 +12,13 @@ function Header() {
         <nav className={styles.nav}>
           <ul>
             <li>
-              <a href="#about">Sobre</a>
+              <Link to="/#about">Sobre</Link>
             </li>
             <li>
-              <a href="#projects">Projetos</a>
+              <Link to="/#projects">Projetos</Link>
             </li>
             <li>
-              <a href="#contact">Contato</a>
+              <Link to="/#contact">Contato</Link>
             </li>
           </ul>
         </nav>
