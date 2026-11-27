@@ -31,7 +31,15 @@ function ProjectRow({ project, number }) {
           </a>
         </div>
       </div>
-      <div className={styles.shot}>[ screenshot do projeto ]</div>
+      {project.imagem ? (
+        <img
+          src={project.imagem}
+          alt={project.imagemAlt ?? ""}
+          className={styles.image}
+        />
+      ) : (
+        <div className={styles.shot}>[ screenshot do projeto ]</div>
+      )}
     </div>
   );
 }

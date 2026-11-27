@@ -15,7 +15,9 @@ function Projects() {
     >
       <div className={styles.head}>
         <h2>Trabalho selecionado</h2>
-        <span className={styles.meta}>{projects.length} PROJETOS</span>
+        <span className={styles.meta}>
+          {projects.length} {projects.length === 1 ? "PROJETO" : "PROJETOS"}
+        </span>
       </div>
 
       <div>

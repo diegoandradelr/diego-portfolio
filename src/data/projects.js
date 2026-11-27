@@ -1,31 +1,17 @@
+import lombadaSonora from "../assets/projects/lombada-sonora.png";
+
 export const projects = [
   {
     id: 1,
-    slug: "task-manager",
-    nome: "Task Manager",
+    slug: "lombada-sonora",
+    nome: "Lombada Sonora",
     descricao:
-      "Aplicação para gerenciar tarefas com drag and drop entre colunas.",
-    tecnologias: ["React", "CSS"],
-    repoUrl: "https://github.com/diegoandradelr/task-manager",
-    deployUrl: "https://task-manager-demo.vercel.app",
-  },
-  {
-    id: 2,
-    slug: "clima-app",
-    nome: "Clima App",
-    descricao: "Consulta previsão do tempo em tempo real usando API pública.",
-    tecnologias: ["React", "API REST"],
-    repoUrl: "https://github.com/diegoandradelr/clima-app",
-    deployUrl: "https://clima-app-demo.vercel.app",
-  },
-  {
-    id: 3,
-    slug: "ecommerce-ui",
-    nome: "E-commerce UI",
-    descricao:
-      "Interface de loja virtual com carrinho de compras funcional. O resto agora é só para testar a quebra de linha e ver se está funcionando exatamente como eu quero. ",
-    tecnologias: ["React", "Context API"],
-    repoUrl: "https://github.com/diegoandradelr/ecommerce-ui",
-    deployUrl: "https://ecommerce-ui-demo.vercel.app",
+      "Uma coleção pessoal de discos que mostra só as lombadas numa estante. Escolha um álbum, leve ao toca-discos animado e ouça uma prévia de 30 segundos.",
+    tecnologias: ["React", "Tailwind CSS", "Vite", "API do iTunes"],
+    repoUrl: "https://github.com/diegoandradelr/lombada-sonora",
+    deployUrl: "https://lombada-sonora.vercel.app",
+    imagem: lombadaSonora,
+    imagemAlt:
+      "Lombada Sonora: o painel do toca-discos à esquerda e a estante de lombadas à direita",
   },
 ];
