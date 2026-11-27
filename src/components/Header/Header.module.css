@@ -14,11 +14,26 @@
 }
 
 .wordmark {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
   font-family: var(--font-mono);
   font-size: 0.82rem;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.08em;
   color: var(--color-text);
   text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+}
+
+@media (max-width: 480px) {
+  .name {
+    display: none;
+  }
 }
 
 .nav ul {
