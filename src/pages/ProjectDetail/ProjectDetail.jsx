@@ -14,6 +14,7 @@ function ProjectDetail() {
 
   return (
     <section className={styles.detail}>
+      <title>{`${project.nome} — Diego Andrade`}</title>
       <Link to="/#projects" className={styles.back}>
         ← Todos os projetos
       </Link>
