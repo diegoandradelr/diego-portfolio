@@ -1,4 +1,5 @@
 import useScrollReveal from "../../hooks/useScrollReveal";
+import TechList from "../../components/TechList/TechList";
 import styles from "./About.module.css";
 
 const working = [
@@ -48,11 +49,7 @@ function About() {
         {stack.map((column) => (
           <div key={column.label}>
             <p className={styles.label}>{column.label}</p>
-            <div className={styles.tags}>
-              {column.items.map((item) => (
-                <span key={item}>{item}</span>
-              ))}
-            </div>
+            <TechList technologies={column.items} />
           </div>
         ))}
       </div>

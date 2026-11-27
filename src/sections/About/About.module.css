@@ -77,22 +77,6 @@
   border-top: 1px solid var(--color-line);
 }
 
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-}
-
-.tags span {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--color-text-secondary);
-  background: var(--color-surface);
-  border: 1px solid var(--color-line-strong);
-  border-radius: 3px;
-  padding: 0.25rem 0.55rem;
-}
-
 @media (max-width: 680px) {
   .grid {
     grid-template-columns: 1fr;
