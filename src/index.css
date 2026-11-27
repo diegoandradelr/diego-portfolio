@@ -6,6 +6,7 @@
 
 body {
   font-family: "Sora", system-ui, sans-serif;
+  background-color: var(--color-bg);
 }
 
 h2 {
@@ -16,13 +17,14 @@ h2 {
 
 :root {
   --color-bg: #f4f1ea;
-  --color-surface: #f4f1ea;
+  --color-surface: #faf8f3;
   --color-surface-2: #ede8db;
   --color-accent: #c2401e;
   --color-text: #1c1f1a;
   --color-text-secondary: #5c5f53;
   --color-text-faint: #6b6c5e;
   --color-line: #dad5c6;
+  --color-line-strong: #c4bda9;
   --color-text-on-accent: #ffffff;
   --font-mono: "DM Mono", monospace;
   --font-serif: "Source Serif 4", Georgia, serif;

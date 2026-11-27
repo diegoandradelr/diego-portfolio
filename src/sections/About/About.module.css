@@ -87,7 +87,8 @@
   font-family: var(--font-mono);
   font-size: 0.72rem;
   color: var(--color-text-secondary);
-  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line-strong);
   border-radius: 3px;
   padding: 0.25rem 0.55rem;
 }
