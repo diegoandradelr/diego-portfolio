@@ -1,6 +1,7 @@
 import { useParams, Link } from "react-router-dom";
 import { projects } from "../../data/projects";
 import TechList from "../../components/TechList/TechList";
+import NotFound from "../NotFound/NotFound";
 import styles from "./ProjectDetail.module.css";
 
 function ProjectDetail() {
@@ -8,7 +9,7 @@ function ProjectDetail() {
   const project = projects.find((p) => p.slug === slug);
 
   if (!project) {
-    return <p>Projeto não encontrado</p>;
+    return <NotFound text="Não encontrei nenhum projeto com esse endereço." />;
   }
 
   return (
