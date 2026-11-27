@@ -14,8 +14,8 @@ function ProjectDetail() {
 
   return (
     <section className={styles.detail}>
-      <Link to="/" className={styles.back}>
-        ← Voltar
+      <Link to="/#projects" className={styles.back}>
+        ← Todos os projetos
       </Link>
 
       <span className={styles.eyebrow}>PROJETO</span>
