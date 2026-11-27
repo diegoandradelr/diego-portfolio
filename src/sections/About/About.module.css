@@ -2,16 +2,6 @@
   max-width: 900px;
   margin: 0 auto;
   padding: 3.4rem 2rem;
-  opacity: 0;
-  transform: translateY(60px);
-  transition:
-    opacity 0.8s ease-out,
-    transform 0.8s ease-out;
-}
-
-.about.visible {
-  opacity: 1;
-  transform: translateY(0);
 }
 
 .grid {
@@ -85,13 +75,5 @@
   .stackGrid {
     grid-template-columns: 1fr;
     gap: 1.6rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .about {
-    opacity: 1;
-    transform: none;
-    transition: none;
   }
 }

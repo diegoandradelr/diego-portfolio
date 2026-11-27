@@ -2,6 +2,7 @@ import useScrollReveal from "../../hooks/useScrollReveal";
 import ProjectRow from "../../components/ProjectRow/ProjectRow";
 import { projects } from "../../data/projects";
 import styles from "./Projects.module.css";
+import reveal from "../../styles/reveal.module.css";
 
 function Projects() {
   const [ref, isVisible] = useScrollReveal();
@@ -10,7 +11,7 @@ function Projects() {
     <section
       id="projects"
       ref={ref}
-      className={`${styles.projects} ${isVisible ? styles.visible : ""}`}
+      className={`${styles.projects} ${reveal.reveal} ${isVisible ? reveal.visible : ""}`}
     >
       <div className={styles.head}>
         <h2>Trabalho selecionado</h2>

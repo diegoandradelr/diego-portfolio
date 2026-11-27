@@ -1,5 +1,6 @@
 import useScrollReveal from "../../hooks/useScrollReveal";
 import styles from "./Contact.module.css";
+import reveal from "../../styles/reveal.module.css";
 
 function Contact() {
   const [ref, isVisible] = useScrollReveal();
@@ -8,7 +9,7 @@ function Contact() {
     <section
       id="contact"
       ref={ref}
-      className={`${styles.contact} ${isVisible ? styles.visible : ""}`}
+      className={`${styles.contact} ${reveal.reveal} ${isVisible ? reveal.visible : ""}`}
     >
       <h2>
         <span className={styles.mark} aria-hidden="true">
