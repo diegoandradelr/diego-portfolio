@@ -15,6 +15,12 @@ h2 {
   letter-spacing: -0.02em;
 }
 
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
 :root {
   --color-bg: #f4f1ea;
   --color-surface: #faf8f3;
