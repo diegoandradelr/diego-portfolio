@@ -41,12 +41,16 @@
 
 .links {
   display: flex;
-  gap: 1.2rem;
+  flex-wrap: wrap;
+  gap: 0 1.2rem;
   font-size: 0.85rem;
-  margin-top: 1rem;
+  margin-top: 0;
 }
 
 .links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--color-text);
   text-decoration: underline;
   text-decoration-color: var(--color-line);
