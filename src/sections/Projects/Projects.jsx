@@ -33,7 +33,7 @@ function Projects() {
         target="_blank"
         rel="noopener noreferrer"
       >
-        Ver mais no GitHub →
+        Ver mais no GitHub <span aria-hidden="true">→</span>
       </a>
     </section>
   );
