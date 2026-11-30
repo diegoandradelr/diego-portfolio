@@ -4,7 +4,7 @@ import styles from "./About.module.css";
 import reveal from "../../styles/reveal.module.css";
 
 const working = [
-  "Componentizo a interface antes de estilizar, pra manter tudo organizado.",
+  "Componentizo a interface antes de estilizar, para manter tudo organizado.",
   "Escrevo CSS pensando em telas de tamanhos diferentes desde o início.",
   "Testo com teclado e leitor de tela antes de considerar pronto.",
   "Pergunto cedo quando não sei algo — economiza tempo dos dois lados.",
