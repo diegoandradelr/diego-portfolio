@@ -30,10 +30,10 @@ function About() {
         <div>
           <h2>Sobre</h2>
           <p>
-            Estou construindo minha carreira em desenvolvimento front-end, com
-            foco em criar interfaces acessíveis, bem pensadas e agradáveis de
-            usar. Cada projeto é uma oportunidade de aprender, testar ideias e
-            evoluir como profissional.
+            Estou construindo minha carreira em desenvolvimento front-end e
+            aprendo fazendo: cada projeto é uma chance de testar uma ideia,
+            entender o que deu errado e fazer melhor. Acessibilidade entra no
+            meu processo desde a primeira linha, não como revisão no fim.
           </p>
         </div>
         <div>

@@ -9,10 +9,9 @@ function Hero() {
           <span className={styles.badge}>DESENVOLVEDOR FRONT-END · REACT</span>
           <h1>Olá, sou Diego Andrade.</h1>
           <p className={styles.lede}>
-            Desenvolvedor front-end com foco em transformar ideias em interfaces
-            simples, intuitivas e bem construídas. Sempre buscando evoluir e
-            criar experiências que façam sentido para quem está do outro lado da
-            tela.
+            Desenvolvo interfaces em React com atenção a acessibilidade,
+            responsividade e código organizado. Gosto de transformar uma ideia
+            em algo simples de usar.
           </p>
         </div>
         <div className={styles.photoWrap}>
